@@ -1,0 +1,16 @@
+{
+  "name": "getpass",
+  "version": "1.0.0",
+  "title": "مكتبة getpass للغة APL",
+  "description": "كلمات عربية إضافية للغة APL (getpass).",
+  "entry": "getpass_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "getpass"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-getpass"
+}
